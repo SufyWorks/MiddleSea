@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/key-art.jpg" alt="Middle Sea: a new chart of the Middle Sea" width="100%">
+  <img src="https://midsea.pages.dev/media/key-art.jpg" alt="Middle Sea: a new chart of the Middle Sea" width="100%">
 </p>
 
 <h1 align="center">Middle Sea</h1>
@@ -7,12 +7,12 @@
 <p align="center"><i>Every province from Lisbon to Muscat, one flag at a time.</i></p>
 
 <p align="center">
-  <b><a href="https://YOUR-NAME.github.io/middle-sea/">Play it free in your browser</a></b><br>
+  <b><a href="https://midsea.pages.dev">Play it free in your browser</a></b><br>
   <sub>Computer or phone. Nothing to install, no account, and your game saves itself.</sub>
 </p>
 
 <p align="center">
-  <img src="media/preview.gif" alt="Rival armies sweep across the map" width="640">
+  <img src="https://midsea.pages.dev/media/preview.gif" alt="Rival armies sweep across the map" width="640">
 </p>
 
 ## The game
@@ -30,22 +30,22 @@ Hold 60% of the map, or be the last nation standing.
 ## Trailer
 
 <p align="center">
-  <a href="media/trailer-720p.mp4"><img src="media/trailer-poster.jpg" alt="Watch the trailer" width="720"></a>
+  <a href="https://midsea.pages.dev/media/trailer-720p.mp4"><img src="https://midsea.pages.dev/media/trailer-poster.jpg" alt="Watch the trailer" width="720"></a>
 </p>
 
 ## Screenshots
 
 <p align="center">
-  <img src="media/shot-1-start.jpg" alt="Choose your nation's name, colour and rivals" width="49%">
-  <img src="media/shot-3-wars.jpg" alt="Wars between rival empires, and a warning that one is coming for you" width="49%">
+  <img src="https://midsea.pages.dev/media/shot-1-start.jpg" alt="Choose your nation's name, colour and rivals" width="49%">
+  <img src="https://midsea.pages.dev/media/shot-3-wars.jpg" alt="Wars between rival empires, and a warning that one is coming for you" width="49%">
 </p>
 <p align="center">
-  <img src="media/shot-4-build.jpg" alt="Build markets, barracks, forts and farms in your provinces" width="49%">
-  <img src="media/shot-5-fleets.jpg" alt="Fleets crossing the sea to land on a far coast" width="49%">
+  <img src="https://midsea.pages.dev/media/shot-4-build.jpg" alt="Build markets, barracks, forts and farms in your provinces" width="49%">
+  <img src="https://midsea.pages.dev/media/shot-5-fleets.jpg" alt="Fleets crossing the sea to land on a far coast" width="49%">
 </p>
 <p align="center">
-  <img src="media/shot-6-empire.jpg" alt="Empires late in the game" width="72%">
-  <img src="media/shot-7-phone.jpg" alt="Playing on a phone" width="24%">
+  <img src="https://midsea.pages.dev/media/shot-6-empire.jpg" alt="Empires late in the game" width="72%">
+  <img src="https://midsea.pages.dev/media/shot-7-phone.jpg" alt="Playing on a phone" width="24%">
 </p>
 
 ## What's in it
